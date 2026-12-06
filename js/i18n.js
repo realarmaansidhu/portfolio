@@ -131,6 +131,10 @@ const ROWS = [
     '分析关键风险指标，识别高管层和关键岗位人员中的漏洞模式，随后开展针对性培训，降低了凭证泄露率。'],
 
   // projects
+  ['Flagship product of Realize Labs, my independent Canadian AI software studio in Montréal. A zero-key, Human-in-the-Loop anti-slop AI growth copilot for X with 24/7 Account Radar, Voice DNA cloning, a Chrome, Brave and Edge extension, and a hosted Remote MCP server for AI agents.',
+    'Produit phare de Realize Labs, mon studio canadien indépendant de logiciels d’IA à Montréal. Un copilote IA anti-slop à supervision humaine et sans clé API pour X, doté d’un radar de comptes 24/7, du clonage de voix (Voice DNA), d’une extension Chrome, Brave et Edge, et d’un serveur MCP distant pour les agents IA.',
+    'Producto insignia de Realize Labs, mi estudio canadiense independiente de software de IA en Montreal. Un copiloto de IA anti-slop con supervisión humana y sin claves API para X, con Radar de Cuentas 24/7, clonación de voz (Voice DNA), extensión para Chrome, Brave y Edge, y un servidor MCP remoto para agentes de IA.',
+    '蒙特利尔独立加拿大 AI 软件工作室 Realize Labs 的旗舰产品。一款无需 API 密钥、以人工审核为核心的 X 平台反水文 AI 增长副驾驶，内置 24/7 账号雷达、Voice DNA 声音克隆、Chrome/Brave/Edge 浏览器扩展以及面向 AI 智能体的远程 MCP 服务器。'],
   ['A personal equity research terminal. A LangChain agent drives 127 live financial tools through the OpenBB MCP server, falling back across data providers and eight LLMs so long research runs finish.',
     'Un terminal personnel de recherche sur les actions. Un agent LangChain pilote 127 outils financiers en temps réel par l’entremise du serveur MCP d’OpenBB, avec des solutions de repli entre fournisseurs de données et huit LLM pour que les longues analyses aillent jusqu’au bout.',
     'Una terminal personal de análisis bursátil. Un agente de LangChain maneja 127 herramientas financieras en tiempo real a través del servidor MCP de OpenBB, con respaldo entre proveedores de datos y ocho LLM para que los análisis largos lleguen hasta el final.',

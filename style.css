@@ -374,6 +374,7 @@ html.menu-open, html.menu-open body { overflow: hidden; }
   .facts { grid-template-columns: repeat(4, 1fr); }
   .facts.plain { grid-template-columns: repeat(2, max-content); gap: 16px 40px; }
   .projects { grid-template-columns: 1fr 1fr; }
+  .proj.feature { grid-column: 1 / -1; }
   .job.has-shot { grid-template-columns: minmax(0, 1fr) 210px; align-items: start; }
   .job-shot img { aspect-ratio: 4 / 5; }
   .book { grid-template-columns: 230px 1fr; gap: 40px; }
