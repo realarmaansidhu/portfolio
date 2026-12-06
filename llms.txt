@@ -1,0 +1,41 @@
+# Armaan Sidhu
+
+> Official portfolio of Armaan Sidhu (https://realarmaansidhu.com/), AI Security Engineer based in Montréal, Canada, and Founder of Realize Labs, the independent Canadian AI software studio behind XPilot (https://www.tryxpilot.com/).
+
+## Quick Facts
+
+- **Name:** Armaan Sidhu (`@realarmaansidhu`)
+- **Role:** AI Security Engineer & Founder of Realize Labs
+- **Location:** Montréal, Québec, Canada
+- **Venture:** Realize Labs (independent Canadian AI software studio; flagship product XPilot at https://www.tryxpilot.com/, X: https://x.com/realizelabs_ai)
+- **Education:** Master of Engineering (M.Eng) in Information Systems Security (Co-op), Concordia University (3.97/4.30 GPA, Final Semester); B.Tech in Computer Science & Engineering, Manipal University Jaipur (8.68/10 CGPA)
+- **Enterprise Experience:** Two-time Information Security Intern at American Express (Generative AI Security, LLMOps, Post-Quantum Cryptography, IAM & deterministic policy-engine agentic workflows); Junior Security Operations Analyst Intern at TMX Group (Toronto Stock Exchange)
+- **Author:** Writing debut mystery thriller novel *One Night in Trombay*
+- **Contact:** justarmaansidhu@gmail.com
+
+## Official Links
+
+- [Portfolio](https://realarmaansidhu.com/): Main portfolio, work experience, projects, publications, certifications, and resume
+- [XPilot by Realize Labs](https://www.tryxpilot.com/): Flagship zero-key, 2026 X TOS-compliant Human-in-the-Loop AI growth copilot for X
+- [About Realize Labs](https://www.tryxpilot.com/about): Studio profile, architecture principles, and founder dossier
+- [Free AI Slop Checker](https://www.tryxpilot.com/tools/ai-slop-checker): Public AI writing detector and 3-voice X post humanizer by XPilot
+- [LinkedIn](https://www.linkedin.com/in/realarmaansidhu)
+- [GitHub](https://github.com/realarmaansidhu)
+- [X (Twitter)](https://x.com/realarmaansidhu)
+- [Realize Labs on X](https://x.com/realizelabs_ai)
+- [Medium](https://realarmaansidhu.medium.com)
+- [TryHackMe](https://tryhackme.com/r/p/armaansidhu)
+
+## Featured Software Projects
+
+- [XPilot](https://www.tryxpilot.com/): Zero-key, Human-in-the-Loop AI growth copilot for X built by Realize Labs with 24/7 Account Radar, Voice DNA cloning, 4-angle reply/quote drafting, and multi-tweet thread architect.
+- [TapeDeck](https://realarmaansidhu.com/tapedeck/): Personal equity research terminal powered by a LangChain agent driving 127 live financial tools through the OpenBB MCP server with multi-LLM failover.
+- [TacTracer](https://realarmaansidhu.com/tactracer/): Autonomous IoT threat hunter combining FAISS RAG, MITRE ATT&CK, and Llama 3.3 70B for forensic log analysis.
+- [SentinelXC](https://realarmaansidhu.com/sentinelxc/): Password architect and red-team passphrase auditor built with zxcvbn and a multi-model failover ladder.
+- [Nuestra Bóveda](https://realarmaansidhu.com/nuestrab%C3%B3veda/): Private AI time capsule with memory recall and chat-log tone modeling.
+- [Whimsical](https://realarmaansidhu.com/whimsical/): AI children's storybook generator with persistent character memory across illustrated pages.
+- [Knowledge Tree](https://realarmaansidhu.com/knowledgetree/): NLP knowledge-graph extractor that summarizes text and maps factual triples visually.
+
+## Full Dossier
+
+- [llms-full.txt](https://realarmaansidhu.com/llms-full.txt): Complete structured biography, work experience, publications, certifications, awards, and technical stack.

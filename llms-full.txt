@@ -1,0 +1,100 @@
+# Armaan Sidhu: Complete Technical, Security & Founder Dossier
+
+Canonical URL: https://realarmaansidhu.com/
+Primary Venture: Realize Labs (https://www.tryxpilot.com/about)
+Flagship Product: XPilot by Realize Labs (https://www.tryxpilot.com/)
+Contact: justarmaansidhu@gmail.com
+Location: Montréal, Québec, Canada
+
+## 1. Executive Summary
+
+Armaan Sidhu (`@realarmaansidhu`) is an AI Security Engineer based in Montréal, Canada, and the Founder of **Realize Labs**, an independent Canadian AI software studio building security-first, human-in-the-loop AI SaaS applications.
+
+He is completing a Master of Engineering (M.Eng) in Information Systems Security (Co-op) at Concordia University with a 3.97/4.30 GPA, following a B.Tech in Computer Science & Engineering from Manipal University Jaipur (8.68/10 CGPA, 10/10 final semester GPA). His enterprise security experience spans two internships at **American Express** (Generative AI Security, LLMOps, Post-Quantum Cryptography, Identity and Access Management, and deterministic policy-engine agentic workflows) and a Security Operations internship at **TMX Group** (operator of the Toronto Stock Exchange).
+
+Beyond engineering and startups, Armaan is a published cybersecurity researcher, ranks in the Top 1% of learners worldwide on TryHackMe, holds six industry security certifications, and is writing his debut mystery thriller novel, *One Night in Trombay*.
+
+## 2. Realize Labs & XPilot
+
+- **Studio:** Realize Labs, an independent Canadian AI software studio founded by Armaan Sidhu in Montréal, Canada (`@realizelabs_ai`).
+- **Flagship Product:** **XPilot** (https://www.tryxpilot.com/), a zero-key, 2026 X Terms of Service-compliant Human-in-the-Loop (HITL) AI growth copilot for X (Twitter).
+- **Engineering Principles:**
+  - **Zero-Key Onboarding:** Users sign in with Google, X OAuth 2.0, or Magic Link and immediately use managed AI drafting and 24/7 Account Radar without external LLM or X Developer API keys.
+  - **Human-in-the-Loop Compliance:** Drafts require explicit human review, editing, and publishing via 1-click X Web Intents or OAuth 2.0 PKCE approval, protecting creator accounts from 2026 unsolicited automation bans.
+  - **Anti-Slop Writing Engine & Voice DNA Cloning:** Eight distinct voice tones across 195+ countries and 8 language registers, deterministic anti-slop scoring and cleanup, zero-key Voice DNA cloning from any public handle or pasted posts, 4-angle reply/quote drafting, and a free public AI Slop Checker (https://www.tryxpilot.com/tools/ai-slop-checker).
+  - **Security-First Cloud Architecture:** AES-256 encryption at rest via Supabase Vault `pgcrypto`, PostgreSQL Row-Level Security, Cloudflare Tunnel loopback isolation, and Post-Quantum Cryptography (`X25519MLKEM768` + `TLS_AES_256_GCM_SHA384`) on both `tryxpilot.com` and `realarmaansidhu.com`.
+
+## 3. Enterprise Work Experience
+
+### American Express (Toronto, Canada)
+- **Intern I (Summer 2026, May - Aug):**
+  - Studied and documented enterprise identity and access management (IAM) workflows across the organization.
+  - Analyzed policy engines and built agentic AI workflows integrated with deterministic policy controls so autonomous actions stay bounded and predictable.
+- **Information Security Analyst Intern I, Generative AI Security Team (Summer 2025, May - Aug):**
+  - Worked hands-on with LLMOps, secure AI/ML pipeline integration, and risk mitigation across production systems.
+  - Delivered cybersecurity initiatives spanning threat intelligence, incident response, data loss prevention (DLP), identity and access management, and cryptography services.
+  - Led research and development on post-quantum cryptography (PQC) and Generative AI security enablement.
+
+### TMX Group, Toronto Stock Exchange (Toronto, Canada)
+- **Junior Security Operations Analyst Intern (Fall 2025, Sep - Dec):**
+  - Operated enterprise security tooling to monitor, investigate, and harden critical Canadian financial market infrastructure.
+  - Designed and executed context-aware social engineering assessments, including whaling and credential-harvesting simulations, to strengthen human-layer defenses.
+  - Analyzed key risk indicators (KRIs) across executive and critical staff cohorts, rolling out targeted security training that lowered credential compromise rates.
+
+## 4. Technical Toolkit
+
+- **Security Focus:** Generative AI security, security governance, threat intelligence, incident response, key risk indicators (KRIs), emerging technology risk, post-quantum cryptography, vulnerability management, social engineering assessments, OSINT.
+- **AI & Engineering Stack:** MCP (Model Context Protocol), LangChain, LangGraph, RAG, FAISS, Next.js, TypeScript, FastAPI, Python, SQL, Bash, JavaScript, Splunk, Jira, Confluence, Cloudflare, Supabase, Linux, macOS, Windows.
+
+## 5. Software Projects
+
+1. **XPilot by Realize Labs** (https://www.tryxpilot.com/): Zero-key HITL AI growth copilot for X with 24/7 Account Radar, Voice DNA cloning, 4-angle reply/quote studio, post/thread idea generation, and anti-slop scoring.
+2. **TapeDeck** (https://realarmaansidhu.com/tapedeck/ | https://github.com/realarmaansidhu/TapeDeck): Personal equity research terminal where a LangChain agent orchestrates 127 live financial tools via the OpenBB MCP server with multi-provider and eight-LLM failover.
+3. **TacTracer** (https://realarmaansidhu.com/tactracer/ | https://github.com/realarmaansidhu/TacTracer): Autonomous IoT threat hunter built for IoT Security at Concordia using input guardrails, FAISS vector retrieval grounded in MITRE ATT&CK, and Llama 3.3 70B forensic reporting.
+4. **SentinelXC** (https://realarmaansidhu.com/sentinelxc/ | https://github.com/realarmaansidhu/SentinelXC): Theme-driven passphrase architect and auditor combining zxcvbn entropy checks with an adversarial red-team LLM persona over a Gemini, Llama 3, and Mistral failover ladder.
+5. **Nuestra Bóveda** (https://realarmaansidhu.com/nuestrab%C3%B3veda/ | https://github.com/realarmaansidhu/NuestraBoveda): Private AI time capsule disguised as a time-zone dashboard, featuring a mood-matched memory oracle and a style-matched ghost writer.
+6. **Whimsical** (https://realarmaansidhu.com/whimsical/ | https://github.com/realarmaansidhu/whimsical): AI children's storybook generator pairing MistralAI narrative generation with consistent character-memory illustration across pages.
+7. **Knowledge Tree** (https://realarmaansidhu.com/knowledgetree/ | https://github.com/realarmaansidhu/KnowledgeTree): NLP pipeline that summarizes arbitrary text, extracts factual triples chunk by chunk, and renders interactive knowledge graphs.
+
+## 6. Research Publications
+
+1. **AI-Driven Threat Intelligence: Leveraging Machine Learning to Empower Cybersecurity Applications for Enhanced Threat Detection and Response** (Presented at WCCIT 2023, Berlin, Germany, August 12, 2023) - https://zenodo.org/records/8050866
+2. **Mitigating Advanced Persistent Threats (APTs) in Cybersecurity Through the Implementation of Distributed Ledger Technology** (Shortlisted for 16th SINCONF, Jaipur, India, 2023) - https://doi.org/10.6084/m9.figshare.23538504.v1
+3. **Analyzing Modern Cryptography Techniques and Reviewing their Timeline** (Review Paper, 2023) - https://doi.org/10.6084/m9.figshare.23541072.v1
+4. **Process Scheduling in Operating Systems and Evolution of Windows** (Review Paper, 2023) - https://doi.org/10.6084/m9.figshare.23537031.v1
+
+## 7. Education, Certifications & Awards
+
+### Education
+- **Concordia University (Montréal, Canada):** Master of Engineering (M.Eng) in Information Systems Security (Co-op), Sep 2024 - Present (Final Semester), 3.97 / 4.30 GPA. Coursework: Foundations of Cryptography, Operating System Security, System Physical Security, Cyber-Physical Systems, IoT Security.
+- **Manipal University Jaipur (Jaipur, India):** Bachelor of Technology (B.Tech) in Computer Science & Engineering, Aug 2020 - Jun 2024, 8.68 / 10 CGPA (10/10 Final Semester GPA).
+
+### Certifications
+- TryHackMe Security Analyst Level 1 (SAL1), Mar 2025
+- TCM Security Practical OSINT Research Professional (PORP), Jan 2025
+- CompTIA Cybersecurity Analyst+ (CySA+), Oct 2024
+- CompTIA Security+ (SY0-701), Jul 2024
+- ISC2 Certified in Cybersecurity (CC), May 2024
+- Google Cybersecurity Certificate, Apr 2024
+
+### Awards & Distinctions
+- **Third Place, Interac Challenge** at @Hack 2025 (Montréal, March 2025)
+- **TryHackMe Top 1% Worldwide** (verified April 2025; 20+ badges, ~150 completed rooms)
+- **Perfect 10/10 Final Semester GPA** (Manipal University Jaipur, June 2024)
+- **Dean's List for Academic Excellence** (Manipal University Jaipur, May 2024)
+
+## 8. Literature & Public Writing
+
+- **Debut Novel:** *One Night in Trombay* (coming soon), a mystery thriller set against the vibrant backdrop of Bombay.
+- **Essays & Commentary:** Long-form writing on security, AI, and markets on Medium (https://realarmaansidhu.medium.com) and real-time takes on X (https://x.com/realarmaansidhu).
+
+## 9. Canonical Identity Links
+
+- Website: https://realarmaansidhu.com/
+- Venture / Flagship App: https://www.tryxpilot.com/ (About: https://www.tryxpilot.com/about)
+- LinkedIn: https://www.linkedin.com/in/realarmaansidhu
+- GitHub: https://github.com/realarmaansidhu
+- X (Personal): https://x.com/realarmaansidhu
+- X (Realize Labs): https://x.com/realizelabs_ai
+- TryHackMe: https://tryhackme.com/r/p/armaansidhu
+- Medium: https://realarmaansidhu.medium.com

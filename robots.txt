@@ -3,4 +3,33 @@ Allow: /
 Disallow: /design-previews/
 Disallow: /dev/
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: BraveBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 Sitemap: https://realarmaansidhu.com/sitemap.xml
+# LLM-readable summary: https://realarmaansidhu.com/llms.txt
+# LLM-readable full dossier: https://realarmaansidhu.com/llms-full.txt
